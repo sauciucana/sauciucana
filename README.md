@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Ana! 👋
 
-<!--
-**sauciucana/sauciucana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science (Artificial Intelligence) student at **Alexandru Ioan Cuza University of Iași (UAIC)**.
 
-Here are some ideas to get you started:
+### Currently working on
+- Improving my skills in **Python**, **C++**, and **Machine Learning**
+- Building university and personal projects
+- Exploring topics related to **AI** and **Cybersecurity**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools & Technologies
+- **Languages:** C++, Python, R, SQL
+- **Tools & IDEs:** Git, GitHub, VS Code, Visual Studio, RStudio, Oracle SQL*Plus, LaTeX
+- **OS:** Linux (Mint) & Windows
+
+### How to reach me
+- **LinkedIn:** www.linkedin.com/in/ana-sauciuc-116b1938a
